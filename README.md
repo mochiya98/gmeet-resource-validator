@@ -1,0 +1,1 @@
+meet resource validator
